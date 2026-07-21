@@ -1,0 +1,9 @@
+- Demonstrated how to provision a secure, scalable, and highly available AWS infrastructure using Terraform modules.
+- Created a custom VPC with public and private subnets, an Internet Gateway, and a NAT Gateway for secure networking.
+- Deployed an ECS cluster using the EC2 launch type to host containerized applications.
+- Configured an Application Load Balancer (ALB) to distribute incoming traffic to ECS tasks.
+- Provisioned an RDS PostgreSQL database in private subnets with Multi-AZ deployment and automated backups.
+- Enabled monitoring and logging using Amazon CloudWatch Log Groups and VPC Flow Logs.
+- Applied Infrastructure as Code (IaC) principles to automate infrastructure provisioning and management.
+- Designed the infrastructure using reusable Terraform modules, improving code maintainability, flexibility, and scalability.
+- Built a strong foundation for deploying and managing production-ready containerized applications on AWS.
